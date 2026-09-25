@@ -31,12 +31,6 @@ Master's student at the Faculty of Computer Science and Information Technologies
 
 ---
 
-## Currently
-
-Wrapping up coursework, tinkering with Go TUI projects, and learning more about systems programming in Zig.
-
----
-
 ## Connect
 
 - Telegram: [@DaniilKoveshnikov](https://t.me/DaniilKoveshnikov)
