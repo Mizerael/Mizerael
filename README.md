@@ -1,6 +1,6 @@
 # Daniil Koveshnikov
 
-`MSc student at SSU • Backend & systems tooling • Go / Python`
+`Postgraduate student at SSU • Software Engineer • Python / Go`
 
 <p>
   <a href="https://t.me/DaniilKoveshnikov"><img src="https://img.shields.io/badge/Telegram-2cb7ee?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -11,7 +11,7 @@
 
 ## About
 
-Master's student at the Faculty of Computer Science and Information Technologies, Saratov State University. I build backend services, TUI tools, and systems-level experiments — mostly in Go and Python, with a growing interest in Zig and C++.
+Postgraduate student at the Faculty of Computer Science and Information Technologies, Saratov State University. I interest in back-end systems, AI/ML and CLI tools; mostly in Python and Go.
 
 ---
 
