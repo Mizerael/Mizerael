@@ -4,7 +4,6 @@
 
 <p>
   <a href="https://t.me/DaniilKoveshnikov"><img src="https://img.shields.io/badge/Telegram-2cb7ee?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://github.com/Mizerael"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
